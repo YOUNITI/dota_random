@@ -354,8 +354,14 @@ function getPool(stageId) {
 }
 
 // Вещи без cal-тега (для этапов кроме стартового)
+// Исключаем cal-only (stages === ["starting"])
 function getNonCalPool() {
-  return config.items.filter(it => !it.stages.includes("starting"));
+  return config.items.filter(it => !(it.stages.length === 1 && it.stages[0] === "starting"));
+}
+
+// Пул для конкретного этапа (не cal, доступен на этом этапе)
+function getStagePool(stageId) {
+  return getNonCalPool().filter(it => it.stages.length === 0 || it.stages.includes(stageId));
 }
 
 // ═══════════════════════════════════════════════════════════
@@ -394,7 +400,7 @@ function genEarly() {
   let spent = 0;
 
   // Гарантируем минимум 1 tapki
-  const tapkiPool = getNonCalPool().filter(i => i.types.includes("boots") && !i.types.includes("upgraded_boots"));
+  const tapkiPool = getStagePool("early").filter(i => i.types.includes("boots") && !i.types.includes("upgraded_boots"));
   if (tapkiPool.length > 0) {
     const boots = pickRandom(tapkiPool);
     picked.push(makeResult(boots, 1));
@@ -402,12 +408,12 @@ function genEarly() {
   }
 
   // Остальные вещи
-  const pool = shuffle(getNonCalPool());
+  const pool = shuffle(getStagePool("early"));
   for (const item of pool) {
     if (picked.length >= 6) break;
     if (spent >= budget) break;
     if (picked.find(p => p.name === item.name && !item.fun)) continue;
-    if (item.types.includes("upgraded_boots")) continue; // нельзя грейд-ботинки
+    if (item.types.includes("upgraded_boots")) continue;
     const qty = item.fun ? (1 + Math.floor(Math.random() * 3)) : 1;
     if (spent + item.cost * qty <= budget) {
       picked.push(makeResult(item, qty));
@@ -431,20 +437,24 @@ function genMid() {
     const item = getItem(r.name);
     if (!item) continue;
 
-    // Если есть улучшения — роллим один вариант
+    const isBoots = item.types.includes("boots");
+
+    // Если есть улучшения — роллим один вариант (50% шанс, как у всех)
     if (item.upgrades_to && item.upgrades_to.length > 0) {
-      const upName = pickRandom(item.upgrades_to);
-      const upItem = getItem(upName);
-      if (upItem) {
-        picked.push(makeResult(upItem, 1, { upgraded: true, upgradedFrom: item.name }));
-        spent += upItem.cost;
-        continue;
+      if (Math.random() < 0.5) {
+        const upName = pickRandom(item.upgrades_to);
+        const upItem = getItem(upName);
+        if (upItem) {
+          picked.push(makeResult(upItem, 1, { upgraded: true, upgradedFrom: item.name }));
+          spent += upItem.cost;
+          continue;
+        }
       }
     }
 
-    // Нет улучшения — 50% замена на другой предмет
-    if (Math.random() < 0.5) {
-      const candidates = getNonCalPool().filter(i =>
+    // Нет улучшения или не выпал — 50% замена на другой предмет (кроме ботинок)
+    if (!isBoots && Math.random() < 0.5) {
+      const candidates = getStagePool("mid").filter(i =>
         i.name !== item.name &&
         !i.types.includes("upgraded_boots") &&
         spent + i.cost <= budget
@@ -463,18 +473,25 @@ function genMid() {
   }
 
   // Если меньше 6 — добираем случайными
-  const pool = shuffle(getNonCalPool());
+  // Гарантируем ботинки если их нет
+  const hasBoots = picked.some(p => getItem(p.name)?.types.includes("boots"));
+  if (!hasBoots) {
+    const bootsPool = getStagePool("mid").filter(i => i.types.includes("boots") && !i.types.includes("upgraded_boots"));
+    if (bootsPool.length > 0 && picked.length < 6) {
+      const b = pickRandom(bootsPool);
+      picked.push(makeResult(b, 1));
+      spent += b.cost;
+    }
+  }
+
+  // Добираем до 6 слотов случайными (без лимита бюджета для мид/лейт)
+  const pool = shuffle(getStagePool("mid"));
   for (const item of pool) {
     if (picked.length >= 6) break;
-    if (spent >= budget) break;
     if (picked.find(p => p.name === item.name && !item.fun)) continue;
-    if (item.types.includes("upgraded_boots") && !picked.find(p => getItem(p.name)?.types.includes("boots"))) {
-      // разрешаем грейд-ботинки только если ещё нет ботинок
-    }
-    if (spent + item.cost <= budget) {
-      picked.push(makeResult(item, 1));
-      spent += item.cost;
-    }
+    if (item.types.includes("upgraded_boots") && !picked.some(p => getItem(p.name)?.types.includes("boots"))) continue;
+    picked.push(makeResult(item, 1));
+    spent += item.cost;
   }
 
   return picked.slice(0, 6);
@@ -497,7 +514,7 @@ function genLate() {
 
     // tapki → 100% улучшение в greyd_tapki
     if (item.types.includes("boots") && !item.types.includes("upgraded_boots")) {
-      const greyd = getNonCalPool().filter(i => i.types.includes("upgraded_boots"));
+      const greyd = getStagePool("late").filter(i => i.types.includes("upgraded_boots"));
       if (greyd.length > 0) {
         const upBoots = pickRandom(greyd);
         picked.push(makeResult(upBoots, 1, { upgraded: true, upgradedFrom: item.name }));
@@ -505,19 +522,20 @@ function genLate() {
       }
     }
 
-    // Если есть улучшения — выбираем один вариант
+    // Если есть улучшения — выбираем вариант > 2500 (или единственный)
     if (item.upgrades_to && item.upgrades_to.length > 0) {
-      const upName = pickRandom(item.upgrades_to);
-      const upItem = getItem(upName);
-      if (upItem) {
+      const upItems = item.upgrades_to.map(n => getItem(n)).filter(Boolean);
+      const expensiveUps = upItems.filter(i => i.cost >= LATE_MIN_COST);
+      if (expensiveUps.length > 0) {
+        const upItem = pickRandom(expensiveUps);
         picked.push(makeResult(upItem, 1, { upgraded: true, upgradedFrom: item.name }));
         continue;
       }
     }
 
-    // Если дешевле 2500 — замена на дорогой
+    // Если дешевле 2500 и нет улучшения > 2500 — замена на дорогой
     if (item.cost < LATE_MIN_COST) {
-      const expensive = getNonCalPool().filter(i =>
+      const expensive = getStagePool("late").filter(i =>
         i.cost >= LATE_MIN_COST &&
         !i.types.includes("upgraded_boots") &&
         i.name !== item.name
@@ -531,6 +549,30 @@ function genLate() {
 
     // Оставляем как есть
     picked.push(makeResult(item, r.qty || 1));
+  }
+
+  // Гарантируем ботинки в лейте
+  const hasBoots = picked.some(p => getItem(p.name)?.types.includes("boots") || getItem(p.name)?.types.includes("upgraded_boots"));
+  if (!hasBoots && picked.length < 6) {
+    const greyd = getStagePool("late").filter(i => i.types.includes("upgraded_boots"));
+    if (greyd.length > 0) {
+      const b = pickRandom(greyd);
+      picked.push(makeResult(b, 1));
+    } else {
+      const boots = getStagePool("late").filter(i => i.types.includes("boots"));
+      if (boots.length > 0) {
+        const b = pickRandom(boots);
+        picked.push(makeResult(b, 1));
+      }
+    }
+  }
+
+  // Добираем до 6 слотов
+  const pool = shuffle(getStagePool("late"));
+  for (const item of pool) {
+    if (picked.length >= 6) break;
+    if (picked.find(p => p.name === item.name && !item.fun)) continue;
+    picked.push(makeResult(item, 1));
   }
 
   return picked.slice(0, 6);
