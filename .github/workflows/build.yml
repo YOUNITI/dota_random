@@ -5,6 +5,9 @@ on:
     branches: [main, master]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     strategy:
@@ -54,3 +57,21 @@ jobs:
         with:
           name: windows-build
           path: src-tauri/target/${{ matrix.target }}/release/bundle/msi/*.msi
+
+  release:
+    needs: build
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Dota 2 Build Randomizer
+          body: Скачай и запусти. Windows — .msi, Linux — .AppImage
+          files: |
+            artifacts/windows-build/*.msi
+            artifacts/linux-build/*.AppImage
