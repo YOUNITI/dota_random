@@ -1,0 +1,1414 @@
+[
+  {
+    "id": 1,
+    "displayName": "Blink Dagger",
+    "price": 2250,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/blink.png"
+  },
+  {
+    "id": 2,
+    "displayName": "Blades of Attack",
+    "price": 450,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/blades_of_attack.png"
+  },
+  {
+    "id": 3,
+    "displayName": "Broadsword",
+    "price": 1000,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/broadsword.png"
+  },
+  {
+    "id": 4,
+    "displayName": "Chainmail",
+    "price": 500,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/chainmail.png"
+  },
+  {
+    "id": 5,
+    "displayName": "Claymore",
+    "price": 1350,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/claymore.png"
+  },
+  {
+    "id": 6,
+    "displayName": "Helm of Iron Will",
+    "price": 975,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/helm_of_iron_will.png"
+  },
+  {
+    "id": 8,
+    "displayName": "Mithril Hammer",
+    "price": 1600,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/mithril_hammer.png"
+  },
+  {
+    "id": 9,
+    "displayName": "Platemail",
+    "price": 1400,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/platemail.png"
+  },
+  {
+    "id": 10,
+    "displayName": "Quarterstaff",
+    "price": 900,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/quarterstaff.png"
+  },
+  {
+    "id": 11,
+    "displayName": "Quelling Blade",
+    "price": 100,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/quelling_blade.png"
+  },
+  {
+    "id": 12,
+    "displayName": "Ring of Protection",
+    "price": 175,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/ring_of_protection.png"
+  },
+  {
+    "id": 13,
+    "displayName": "Gauntlets of Strength",
+    "price": 140,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/gauntlets.png"
+  },
+  {
+    "id": 14,
+    "displayName": "Slippers of Agility",
+    "price": 140,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/slippers.png"
+  },
+  {
+    "id": 15,
+    "displayName": "Mantle of Intelligence",
+    "price": 140,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/mantle.png"
+  },
+  {
+    "id": 16,
+    "displayName": "Iron Branch",
+    "price": 55,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/branches.png"
+  },
+  {
+    "id": 17,
+    "displayName": "Belt of Strength",
+    "price": 450,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/belt_of_strength.png"
+  },
+  {
+    "id": 18,
+    "displayName": "Band of Elvenskin",
+    "price": 450,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/boots_of_elves.png"
+  },
+  {
+    "id": 19,
+    "displayName": "Robe of the Magi",
+    "price": 450,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/robe.png"
+  },
+  {
+    "id": 20,
+    "displayName": "Circlet",
+    "price": 155,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/circlet.png"
+  },
+  {
+    "id": 21,
+    "displayName": "Ogre Axe",
+    "price": 1000,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/ogre_axe.png"
+  },
+  {
+    "id": 22,
+    "displayName": "Blade of Alacrity",
+    "price": 1000,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/blade_of_alacrity.png"
+  },
+  {
+    "id": 23,
+    "displayName": "Staff of Wizardry",
+    "price": 1000,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/staff_of_wizardry.png"
+  },
+  {
+    "id": 24,
+    "displayName": "Ultimate Orb",
+    "price": 2800,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/ultimate_orb.png"
+  },
+  {
+    "id": 25,
+    "displayName": "Gloves of Haste",
+    "price": 450,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/gloves.png"
+  },
+  {
+    "id": 26,
+    "displayName": "Morbid Mask",
+    "price": 900,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/lifesteal.png"
+  },
+  {
+    "id": 27,
+    "displayName": "Ring of Regen",
+    "price": 175,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/ring_of_regen.png"
+  },
+  {
+    "id": 28,
+    "displayName": "Sage's Mask",
+    "price": 175,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/sobi_mask.png"
+  },
+  {
+    "id": 29,
+    "displayName": "Boots of Speed",
+    "price": 500,
+    "category": "tapki",
+    "icon_url": "https://dota2protracker.com/static/items/boots.png"
+  },
+  {
+    "id": 30,
+    "displayName": "Gem of True Sight",
+    "price": 900,
+    "category": "cal",
+    "icon_url": "https://dota2protracker.com/static/items/gem.png"
+  },
+  {
+    "id": 31,
+    "displayName": "Cloak",
+    "price": 900,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/cloak.png"
+  },
+  {
+    "id": 32,
+    "displayName": "Talisman of Evasion",
+    "price": 1300,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/talisman_of_evasion.png"
+  },
+  {
+    "id": 33,
+    "displayName": "Cheese",
+    "price": 3000,
+    "category": "huina",
+    "icon_url": "https://dota2protracker.com/static/items/cheese.png"
+  },
+  {
+    "id": 34,
+    "displayName": "Magic Stick",
+    "price": 200,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/magic_stick.png"
+  },
+ 
+  {
+    "id": 36,
+    "displayName": "Magic Wand",
+    "price": 460,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/magic_wand.png"
+  },
+  {
+    "id": 37,
+    "displayName": "Ghost Scepter",
+    "price": 1500,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/ghost.png"
+  },
+  {
+    "id": 38,
+    "displayName": "Clarity",
+    "price": 60,
+    "category": "cal",
+    "icon_url": "https://dota2protracker.com/static/items/clarity.png"
+  },
+  {
+    "id": 39,
+    "displayName": "Healing Salve",
+    "price": 100,
+    "category": "cal",
+    "icon_url": "https://dota2protracker.com/static/items/flask.png"
+  },
+  {
+    "id": 41,
+    "displayName": "Bottle",
+    "price": 675,
+    "category": "bottle",
+    "icon_url": "https://dota2protracker.com/static/items/bottle.png"
+  },
+  {
+    "id": 44,
+    "displayName": "Tango",
+    "price": 90,
+    "category": "cal",
+    "icon_url": "https://dota2protracker.com/static/items/tango.png"
+  },
+ 
+  {
+    "id": 48,
+    "displayName": "Boots of Travel",
+    "price": 2500,
+    "category": "tapki",
+    "icon_url": "https://dota2protracker.com/static/items/travel_boots.png"
+  },
+  {
+    "id": 50,
+    "displayName": "Phase Boots",
+    "price": 1450,
+    "category": "tapki",
+    "icon_url": "https://dota2protracker.com/static/items/phase_boots.png"
+  },
+  {
+    "id": 51,
+    "displayName": "Demon Edge",
+    "price": 2200,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/demon_edge.png"
+  },
+  {
+    "id": 52,
+    "displayName": "Eaglesong",
+    "price": 2800,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/eagle.png"
+  },
+  {
+    "id": 53,
+    "displayName": "Reaver",
+    "price": 2800,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/reaver.png"
+  },
+  {
+    "id": 54,
+    "displayName": "Sacred Relic",
+    "price": 3400,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/relic.png"
+  },
+  {
+    "id": 55,
+    "displayName": "Hyperstone",
+    "price": 2000,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/hyperstone.png"
+  },
+  {
+    "id": 56,
+    "displayName": "Ring of Health",
+    "price": 700,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/ring_of_health.png"
+  },
+  {
+    "id": 57,
+    "displayName": "Void Stone",
+    "price": 700,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/void_stone.png"
+  },
+  {
+    "id": 58,
+    "displayName": "Mystic Staff",
+    "price": 2800,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/mystic_staff.png"
+  },
+  {
+    "id": 59,
+    "displayName": "Energy Booster",
+    "price": 800,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/energy_booster.png"
+  },
+  {
+    "id": 60,
+    "displayName": "Point Booster",
+    "price": 1200,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/point_booster.png"
+  },
+  {
+    "id": 61,
+    "displayName": "Vitality Booster",
+    "price": 1000,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/vitality_booster.png"
+  },
+  {
+    "id": 63,
+    "displayName": "Power Treads",
+    "price": 1400,
+    "category": "tapki",
+    "icon_url": "https://dota2protracker.com/static/items/power_treads.png"
+  },
+ 
+  {
+    "id": 65,
+    "displayName": "Hand of Midas",
+    "price": 2200,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/hand_of_midas.png"
+  },
+  {
+    "id": 67,
+    "displayName": "Oblivion Staff",
+    "price": 1625,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/oblivion_staff.png"
+  },
+  {
+    "id": 69,
+    "displayName": "Perseverance",
+    "price": 1400,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/pers.png"
+  },
+
+  {
+    "id": 73,
+    "displayName": "Bracer",
+    "price": 505,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/bracer.png"
+  },
+
+  {
+    "id": 75,
+    "displayName": "Wraith Band",
+    "price": 505,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/wraith_band.png"
+  },
+
+  {
+    "id": 77,
+    "displayName": "Null Talisman",
+    "price": 505,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/null_talisman.png"
+  },
+
+  {
+    "id": 79,
+    "displayName": "Mekansm",
+    "price": 1775,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/mekansm.png"
+  },
+  {
+    "id": 81,
+    "displayName": "Vladmir's Offering",
+    "price": 2200,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/vladmir.png"
+  },
+  {
+    "id": 86,
+    "displayName": "Buckler",
+    "price": 425,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/buckler.png"
+  },
+ 
+  {
+    "id": 88,
+    "displayName": "Ring of Basilius",
+    "price": 425,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/ring_of_basilius.png"
+  },
+  {
+    "id": 90,
+    "displayName": "Pipe of Insight",
+    "price": 3725,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/pipe.png"
+  },
+ 
+  {
+    "id": 92,
+    "displayName": "Urn of Shadows",
+    "price": 875,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/urn_of_shadows.png"
+  },
+ 
+  {
+    "id": 94,
+    "displayName": "Headdress",
+    "price": 425,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/headdress.png"
+  },
+  {
+    "id": 96,
+    "displayName": "Scythe of Vyse",
+    "price": 5200,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/sheepstick.png"
+  },
+
+  {
+    "id": 98,
+    "displayName": "Orchid Malevolence",
+    "price": 3275,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/orchid.png"
+  },
+ 
+  {
+    "id": 100,
+    "displayName": "Eul's Scepter of Divinity",
+    "price": 2600,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/cyclone.png"
+  },
+ 
+  {
+    "id": 102,
+    "displayName": "Force Staff",
+    "price": 2200,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/force_staff.png"
+  },
+ 
+  {
+    "id": 104,
+    "displayName": "Dagon_5lvl",
+    "price": 7400,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/dagon.png"
+  },
+   {
+    "id": 104,
+    "displayName": "Dagon_4lvl",
+    "price": 6300,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/dagon.png"
+  },
+   {
+    "id": 104,
+    "displayName": "Dagon_3lvl",
+    "price": 5200,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/dagon.png"
+  },
+   {
+    "id": 104,
+    "displayName": "Dagon_2lvl",
+    "price": 4100,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/dagon.png"
+  },
+   {
+    "id": 104,
+    "displayName": "Dagon_1lvl",
+    "price": 3000,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/dagon.png"
+  },
+  {
+    "id": 108,
+    "displayName": "Aghanim's Scepter",
+    "price": 4200,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/ultimate_scepter.png"
+  },
+ 
+  {
+    "id": 110,
+    "displayName": "Refresher Orb",
+    "price": 5000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/refresher.png"
+  },
+ 
+  {
+    "id": 112,
+    "displayName": "Assault Cuirass",
+    "price": 5125,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/assault.png"
+  },
+
+  {
+    "id": 114,
+    "displayName": "Heart of Tarrasque",
+    "price": 5200,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/heart.png"
+  },
+ 
+  {
+    "id": 116,
+    "displayName": "Black King Bar",
+    "price": 4050,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/black_king_bar.png"
+  },
+  {
+    "id": 117,
+    "displayName": "Aegis of the Immortal",
+    "price": 0,
+    "category": "huina",
+    "icon_url": "https://dota2protracker.com/static/items/aegis.png"
+  },
+
+  {
+    "id": 119,
+    "displayName": "Shiva's Guard",
+    "price": 4500,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/shivas_guard.png"
+  },
+ 
+  {
+    "id": 121,
+    "displayName": "Bloodstone",
+    "price": 4700,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/bloodstone.png"
+  },
+ 
+  {
+    "id": 123,
+    "displayName": "Linken's Sphere",
+    "price": 4800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/sphere.png"
+  },
+
+  {
+    "id": 125,
+    "displayName": "Vanguard",
+    "price": 1700,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/vanguard.png"
+  },
+
+  {
+    "id": 127,
+    "displayName": "Blade Mail",
+    "price": 2350,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/blade_mail.png"
+  },
+  {
+    "id": 129,
+    "displayName": "Soul Booster",
+    "price": 3000,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/soul_booster.png"
+  },
+  {
+    "id": 133,
+    "displayName": "Divine Rapier",
+    "price": 5600,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/rapier.png"
+  },
+ 
+  {
+    "id": 135,
+    "displayName": "Monkey King Bar",
+    "price": 5000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/monkey_king_bar.png"
+  },
+ 
+  {
+    "id": 137,
+    "displayName": "Radiance",
+    "price": 4700,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/radiance.png"
+  },
+  {
+    "id": 139,
+    "displayName": "Butterfly",
+    "price": 5000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/butterfly.png"
+  },
+
+  {
+    "id": 141,
+    "displayName": "Daedalus",
+    "price": 5100,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/greater_crit.png"
+  },
+ 
+  {
+    "id": 143,
+    "displayName": "Skull Basher",
+    "price": 2875,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/basher.png"
+  },
+
+  {
+    "id": 145,
+    "displayName": "Battle Fury",
+    "price": 3900,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/bfury.png"
+  },
+
+  {
+    "id": 147,
+    "displayName": "Manta Style",
+    "price": 4550,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/manta.png"
+  },
+  {
+    "id": 149,
+    "displayName": "Crystalys",
+    "price": 2000,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/lesser_crit.png"
+  },
+
+  {
+    "id": 151,
+    "displayName": "Armlet of Mordiggian",
+    "price": 2500,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/armlet.png"
+  },
+  {
+    "id": 152,
+    "displayName": "Shadow Blade",
+    "price": 3250,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/invis_sword.png"
+  },
+  {
+    "id": 154,
+    "displayName": "Sange and Yasha",
+    "price": 4000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/sange_and_yasha.png"
+  },
+
+  {
+    "id": 156,
+    "displayName": "Satanic",
+    "price": 5050,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/satanic.png"
+  },
+ 
+  {
+    "id": 158,
+    "displayName": "Mjollnir",
+    "price": 5500,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/mjollnir.png"
+  },
+  {
+    "id": 160,
+    "displayName": "Eye of Skadi",
+    "price": 5900,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/skadi.png"
+  },
+
+  {
+    "id": 162,
+    "displayName": "Sange",
+    "price": 2000,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/sange.png"
+  },
+
+  {
+    "id": 164,
+    "displayName": "Helm of the Dominator",
+    "price": 2550,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/helm_of_the_dominator.png"
+  },
+
+  {
+    "id": 166,
+    "displayName": "Maelstrom",
+    "price": 2950,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/maelstrom.png"
+  },
+  {
+    "id": 168,
+    "displayName": "Desolator",
+    "price": 3500,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/desolator.png"
+  },
+  {
+    "id": 170,
+    "displayName": "Yasha",
+    "price": 2000,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/yasha.png"
+  },
+
+  {
+    "id": 172,
+    "displayName": "Mask of Madness",
+    "price": 1800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/mask_of_madness.png"
+  },
+ 
+  {
+    "id": 174,
+    "displayName": "Diffusal Blade",
+    "price": 2500,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/diffusal_blade.png"
+  },
+  {
+    "id": 176,
+    "displayName": "Ethereal Blade",
+    "price": 5200,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/ethereal_blade.png"
+  },
+
+  {
+    "id": 178,
+    "displayName": "Soul Ring",
+    "price": 805,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/soul_ring.png"
+  },
+  {
+    "id": 180,
+    "displayName": "Arcane Boots",
+    "price": 1500,
+    "category": "tapki",
+    "icon_url": "https://dota2protracker.com/static/items/arcane_boots.png"
+  },
+  {
+    "id": 181,
+    "displayName": "Orb of Venom",
+    "price": 350,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/orb_of_venom.png"
+  },
+ 
+  {
+    "id": 185,
+    "displayName": "Drum of Endurance",
+    "price": 1625,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/ancient_janggo.png"
+  },
+ 
+  {
+    "id": 190,
+    "displayName": "Veil of Discord",
+    "price": 1700,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/veil_of_discord.png"
+  },
+
+  {
+    "id": 206,
+    "displayName": "Rod of Atos",
+    "price": 2250,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/rod_of_atos.png"
+  },
+
+  {
+    "id": 208,
+    "displayName": "Abyssal Blade",
+    "price": 6150,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/abyssal_blade.png"
+  },
+ 
+  {
+    "id": 210,
+    "displayName": "Heaven's Halberd",
+    "price": 2400,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/heavens_halberd.png"
+  },
+
+  {
+    "id": 214,
+    "displayName": "Tranquil Boots",
+    "price": 900,
+    "category": "tapki",
+    "icon_url": "https://dota2protracker.com/static/items/tranquil_boots.png"
+  },
+  {
+    "id": 215,
+    "displayName": "Shadow Amulet",
+    "price": 900,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/shadow_amulet.png"
+  },
+  {
+    "id": 216,
+    "displayName": "Enchanted Mango",
+    "price": 65,
+    "category": "cal",
+    "icon_url": "https://dota2protracker.com/static/items/enchanted_mango.png"
+  },
+  {
+    "id": 220,
+    "displayName": "Boots of Travel 2",
+    "price": 4500,
+    "category": "greyd_tapki",
+    "icon_url": "https://dota2protracker.com/static/items/travel_boots_2.png"
+  },
+ 
+  {
+    "id": 223,
+    "displayName": "Meteor Hammer",
+    "price": 2750,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/meteor_hammer.png"
+  },
+
+  {
+    "id": 225,
+    "displayName": "Nullifier",
+    "price": 4350,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/nullifier.png"
+  },
+  {
+    "id": 226,
+    "displayName": "Lotus Orb",
+    "price": 3850,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/lotus_orb.png"
+  },
+  {
+    "id": 229,
+    "displayName": "Solar Crest",
+    "price": 2575,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/solar_crest.png"
+  },
+  {
+    "id": 231,
+    "displayName": "Guardian Greaves",
+    "price": 4350,
+    "category": "greyd_tapki",
+    "icon_url": "https://dota2protracker.com/static/items/guardian_greaves.png"
+  },
+  {
+    "id": 232,
+    "displayName": "Aether Lens",
+    "price": 2100,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/aether_lens.png"
+  },
+  {
+    "id": 235,
+    "displayName": "Octarine Core",
+    "price": 4900,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/octarine_core.png"
+  },
+  {
+    "id": 236,
+    "displayName": "Dragon Lance",
+    "price": 1900,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/dragon_lance.png"
+  },
+  {
+    "id": 237,
+    "displayName": "Faerie Fire",
+    "price": 65,
+    "category": "cal",
+    "icon_url": "https://dota2protracker.com/static/items/faerie_fire.png"
+  },
+  {
+    "id": 240,
+    "displayName": "Blight Stone",
+    "price": 300,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/blight_stone.png"
+  },
+  {
+    "id": 242,
+    "displayName": "Crimson Guard",
+    "price": 3725,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/crimson_guard.png"
+  },
+  {
+    "id": 244,
+    "displayName": "Wind Lace",
+    "price": 225,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/wind_lace.png"
+  },
+  {
+    "id": 247,
+    "displayName": "Moon Shard",
+    "price": 4000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/moon_shard.png"
+  },
+  {
+    "id": 249,
+    "displayName": "Silver Edge",
+    "price": 5700,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/silver_edge.png"
+  },
+  {
+    "id": 250,
+    "displayName": "Bloodthorn",
+    "price": 6250,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/bloodthorn.png"
+  },
+  {
+    "id": 252,
+    "displayName": "Echo Sabre",
+    "price": 2700,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/echo_sabre.png"
+  },
+  {
+    "id": 254,
+    "displayName": "Glimmer Cape",
+    "price": 2150,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/glimmer_cape.png"
+  },
+  {
+    "id": 256,
+    "displayName": "Aeon Disk",
+    "price": 3000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/aeon_disk.png"
+  },
+  {
+    "id": 259,
+    "displayName": "Kaya",
+    "price": 2000,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/kaya.png"
+  },
+  {
+    "id": 261,
+    "displayName": "Crown",
+    "price": 450,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/crown.png"
+  },
+  {
+    "id": 263,
+    "displayName": "Hurricane Pike",
+    "price": 4450,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/hurricane_pike.png"
+  },
+  {
+    "id": 265,
+    "displayName": "Infused Raindrops",
+    "price": 225,
+    "category": "cal",
+    "icon_url": "https://dota2protracker.com/static/items/infused_raindrop.png"
+  },
+  {
+    "id": 267,
+    "displayName": "Spirit Vessel",
+    "price": 2725,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/spirit_vessel.png"
+  },
+  {
+    "id": 269,
+    "displayName": "Holy Locket",
+    "price": 2250,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/holy_locket.png"
+  },
+  {
+    "id": 271,
+    "displayName": "Aghanim's Blessing",
+    "price": 5800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/ultimate_scepter_2.png"
+  },
+  {
+    "id": 273,
+    "displayName": "Kaya and Sange",
+    "price": 4000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/kaya_and_sange.png"
+  },
+  {
+    "id": 277,
+    "displayName": "Yasha and Kaya",
+    "price": 4000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/yasha_and_kaya.png"
+  },
+  {
+    "id": 279,
+    "displayName": "Ring of Tarrasque",
+    "price": 1700,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/ring_of_tarrasque.png"
+  },
+  {
+    "id": 473,
+    "displayName": "Voodoo Mask",
+    "price": 650,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/voodoo_mask.png"
+  },
+  {
+    "id": 485,
+    "displayName": "Blitz Knuckles",
+    "price": 1000,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/blitz_knuckles.png"
+  },
+  {
+    "id": 533,
+    "displayName": "Witch Blade Recipe",
+    "price": 300,
+    "category": null,
+    "icon_url": "https://dota2protracker.com/static/items/recipe_witch_blade.png"
+  },
+  {
+    "id": 534,
+    "displayName": "Witch Blade",
+    "price": 2775,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/witch_blade.png"
+  },
+  {
+    "id": 569,
+    "displayName": "Orb of Corrosion",
+    "price": 880,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/orb_of_corrosion.png"
+  },
+  {
+    "id": 596,
+    "displayName": "Falcon Blade",
+    "price": 1125,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/falcon_blade.png"
+  },
+  {
+    "id": 597,
+    "displayName": "Mage Slayer Recipe",
+    "price": 400,
+    "category": null,
+    "icon_url": "https://dota2protracker.com/static/items/recipe_mage_slayer.png"
+  },
+  {
+    "id": 598,
+    "displayName": "Mage Slayer",
+    "price": 3100,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/mage_slayer.png"
+  },
+  {
+    "id": 599,
+    "displayName": "Falcon Blade Recipe",
+    "price": 250,
+    "category": null,
+    "icon_url": "https://dota2protracker.com/static/items/recipe_falcon_blade.png"
+  },
+  {
+    "id": 600,
+    "displayName": "Overwhelming Blink",
+    "price": 6800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/overwhelming_blink.png"
+  },
+  {
+    "id": 603,
+    "displayName": "Swift Blink",
+    "price": 6800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/swift_blink.png"
+  },
+  {
+    "id": 604,
+    "displayName": "Arcane Blink",
+    "price": 6800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/arcane_blink.png"
+  },
+  {
+    "id": 606,
+    "displayName": "Arcane Blink Recipe",
+    "price": 1750,
+    "category": null,
+    "icon_url": "https://dota2protracker.com/static/items/recipe_arcane_blink.png"
+  },
+  {
+    "id": 607,
+    "displayName": "Swift Blink Recipe",
+    "price": 1750,
+    "category": null,
+    "icon_url": "https://dota2protracker.com/static/items/recipe_swift_blink.png"
+  },
+  {
+    "id": 608,
+    "displayName": "Overwhelming Blink Recipe",
+    "price": 1750,
+    "category": null,
+    "icon_url": "https://dota2protracker.com/static/items/recipe_overwhelming_blink.png"
+  },
+  {
+    "id": 609,
+    "displayName": "Aghanim's Shard",
+    "price": 1400,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/aghanims_shard.png"
+  },
+  {
+    "id": 610,
+    "displayName": "Wind Waker",
+    "price": 6800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/wind_waker.png"
+  },
+  {
+    "id": 612,
+    "displayName": "Wind Waker Recipe",
+    "price": 1400,
+    "category": null,
+    "icon_url": "https://dota2protracker.com/static/items/recipe_wind_waker.png"
+  },
+  {
+    "id": 931,
+    "displayName": "Boots of Bearing",
+    "price": 4225,
+    "category": "greyd_tapki",
+    "icon_url": "https://dota2protracker.com/static/items/boots_of_bearing.png"
+  },
+  {
+    "id": 939,
+    "displayName": "Harpoon",
+    "price": 4700,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/harpoon.png"
+  },
+  {
+    "id": 964,
+    "displayName": "Diffusal Blade",
+    "price": -1,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/diffusal_blade_2.png"
+  },
+  {
+    "id": 1097,
+    "displayName": "Disperser",
+    "price": 6100,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/disperser.png"
+  },
+
+  {
+    "id": 1107,
+    "displayName": "Phylactery",
+    "price": 2600,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/phylactery.png"
+  },
+  {
+    "id": 1122,
+    "displayName": "Diadem",
+    "price": 1000,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/diadem.png"
+  },
+  {
+    "id": 1123,
+    "displayName": "Blood Grenade",
+    "price": 50,
+    "category": "cal",
+    "icon_url": "https://dota2protracker.com/static/items/blood_grenade.png"
+  },
+  {
+    "id": 1127,
+    "displayName": "Pavise Recipe",
+    "price": 675,
+    "category": null,
+    "icon_url": "https://dota2protracker.com/static/items/recipe_pavise.png"
+  },
+  {
+    "id": 1128,
+    "displayName": "Pavise",
+    "price": 1250,
+    "category": "lvl",
+    "icon_url": "https://dota2protracker.com/static/items/pavise.png"
+  },
+  {
+    "id": 1466,
+    "displayName": "Gleipnir",
+    "price": 4650,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/gungir.png"
+  },
+  {
+    "id": 1575,
+    "displayName": "Orb of Frost",
+    "price": 300,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/orb_of_frost.png"
+  },
+  {
+    "id": 1806,
+    "displayName": "Parasma",
+    "price": 5975,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/parasma.png"
+  },
+  {
+    "id": 1808,
+    "displayName": "Khanda",
+    "price": 5600,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/khanda.png"
+  },
+  {
+    "id": 1847,
+    "displayName": "Splintmail",
+    "price": 950,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/splintmail.png"
+  },
+  {
+    "id": 1848,
+    "displayName": "Shawl",
+    "price": 450,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/shawl.png"
+  },
+  {
+    "id": 1849,
+    "displayName": "Wizard Hat",
+    "price": 250,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/wizard_hat.png"
+  },
+  {
+    "id": 1852,
+    "displayName": "Essence Distiller",
+    "price": 1775,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/essence_distiller.png"
+  },
+  {
+    "id": 1854,
+    "displayName": "Consecrated Wraps",
+    "price": 2600,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/consecrated_wraps.png"
+  },
+  {
+    "id": 1856,
+    "displayName": "Crella's Crozier",
+    "price": 4800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/crellas_crozier.png"
+  },
+  {
+    "id": 1858,
+    "displayName": "Hydra's Breath",
+    "price": 5900,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/hydras_breath.png"
+  },
+  {
+    "id": 1872,
+    "displayName": "Chasm Stone",
+    "price": 900,
+    "category": "parts",
+    "icon_url": "https://dota2protracker.com/static/items/chasm_stone.png"
+  },
+  {
+    "id": 1942,
+    "displayName": "Bloodslinger",
+    "price": 925,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/bloodslinger.png"
+  },
+  {
+    "id": 1944,
+    "displayName": "Ristul's Devotion",
+    "price": 3800,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/ristuls_devotion.png"
+  },
+  {
+    "id": 1946,
+    "displayName": "Starforge",
+    "price": 6000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/starforge.png"
+  },
+  {
+    "id": 1948,
+    "displayName": "Skypiercer",
+    "price": 6000,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/skypiercer.png"
+  },
+  {
+    "id": 1953,
+    "displayName": "Sabatons of Mordiggian",
+    "price": 5950,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/berserkers_sabatons.png"
+  },
+  {
+    "id": 1955,
+    "displayName": "Caduceus",
+    "price": 5400,
+    "category": "item",
+    "icon_url": "https://dota2protracker.com/static/items/caduceus.png"
+  }
+]

@@ -1,0 +1,763 @@
+{
+  "recipe_arcane_blink": {
+    "components": [
+      "blink_dagger*",
+      "mystic_staff"
+    ]
+  },
+  "recipe_swift_blink": {
+    "components": [
+      "blink_dagger*",
+      "eaglesong"
+    ]
+  },
+  "recipe_overwhelming_blink": {
+    "components": [
+      "blink_dagger*",
+      "reaver"
+    ]
+  },
+  "recipe_moon_shard": {
+    "components": [
+      "hyperstone",
+      "hyperstone"
+    ]
+  },
+  "recipe_magic_wand": {
+    "components": [
+      "magic_stick*",
+      "branches",
+      "branches"
+    ]
+  },
+  "recipe_bloodslinger": {
+    "components": [
+      "sange_mask",
+      "mantle_of_intelligence",
+      "mantle_of_intelligence",
+      "blood_grenade"
+    ]
+  },
+  "recipe_travel_boots": {
+    "components": [
+      "boots_of_speed*"
+    ]
+  },
+  "recipe_travel_boots_2": {
+    "components": [
+      "travel_boots*"
+    ]
+  },
+  "recipe_phase_boots": {
+    "components": [
+      "boots_of_speed*",
+      "chainmail",
+      "blades_of_attack"
+    ]
+  },
+  "recipe_power_treads": {
+    "components": [
+      "boots_of_speed*",
+      "gloves_of_haste*",
+      "belt_of_strength"
+    ]
+  },
+  "recipe_phylactery": {
+    "components": [
+      "persiveranse",
+      "diadem"
+    ]
+  },
+  "recipe_angels_demise": {
+    "components": [
+      "phylactery",
+      "soul_booster"
+    ]
+  },
+  "recipe_caduceus": {
+    "components": [
+      "force_staff",
+      "phylactery"
+    ]
+  },
+  "recipe_hand_of_midas": {
+    "components": [
+      "gloves_of_haste*"
+    ]
+  },
+  "recipe_oblivion_staff": {
+    "components": [
+      "blitz_knuckles",
+      "robe_of_the_magi",
+      "sange_mask"
+    ]
+  },
+  "recipe_witch_blade": {
+    "components": [
+      "oblivion_staff",
+      "chainmail"
+    ]
+  },
+  "recipe_pers": {
+    "components": [
+      "ring_of_health",
+      "void_stone"
+    ]
+  },
+  "recipe_bracer": {
+    "components": [
+      "circlet",
+      "gauntlets"
+    ]
+  },
+  "recipe_wraith_band": {
+    "components": [
+      "circlet",
+      "slippers_of_agility"
+    ]
+  },
+  "recipe_null_talisman": {
+    "components": [
+      "circlet",
+      "mantle_of_intelligence"
+    ]
+  },
+  "recipe_mekansm": {
+    "components": [
+      "headdress",
+      "chainmail"
+    ]
+  },
+  "recipe_vladmir_offering": {
+    "components": [
+      "buckler",
+      "ring_of_basilius",
+      "morbid_mask",
+      "blades_of_attack"
+    ]
+  },
+  "recipe_ristuls_devotion": {
+    "components": [
+      "vladmirs_offering",
+      "splintmail",
+      "voodoo_mask"
+    ]
+  },
+  "recipe_wraith_pact": {
+    "components": [
+      "vladmirs_offering",
+      "point_booster"
+    ]
+  },
+  "recipe_buckler": {
+    "components": [
+      "ring_of_protection"
+    ]
+  },
+  "recipe_ring_of_basilius": {
+    "components": [
+      "sange_mask"
+    ]
+  },
+  "recipe_holy_locket": {
+    "components": [
+      "magic_wand",
+      "crown"
+    ]
+  },
+  "recipe_pipe": {
+    "components": [
+      "ring_of_tarrasque",
+      "cloak*",
+      "shawl"
+    ]
+  },
+  "recipe_urn_of_shadows": {
+    "components": [
+      "sange_mask",
+      "ring_of_protection",
+      "circlet"
+    ]
+  },
+  "recipe_headdress": {
+    "components": [
+      "ring_of_regen"
+    ]
+  },
+  "recipe_orchid_malevolence": {
+    "components": [
+      "oblivion_staff",
+      "claymore"
+    ]
+  },
+  "recipe_bloodthorn": {
+    "components": [
+      "orchid_malevolence*",
+      "oblivion_staff"
+    ]
+  },
+  "recipe_echo_sabre": {
+    "components": [
+      "ogre_axe",
+      "broadsword",
+      "void_stone"
+    ]
+  },
+  "recipe_Eul's_Scepter_of_Divinity": {
+    "components": [
+      "staff_of_wizardry",
+      "void_stone",
+      "wind_lace"
+    ]
+  },
+  "recipe_wind_waker": {
+    "components": [
+      "Eul's_Scepter_of_Divinity*",
+      "mystic_staff"
+    ]
+  },
+  "recipe_aether_lens": {
+    "components": [
+      "energy_booster",
+      "void_stone"
+    ]
+  },
+  "recipe_force_staff": {
+    "components": [
+      "staff_of_wizardry",
+      "fluffy_hat"
+    ]
+  },
+  "recipe_hurricane_pike": {
+    "components": [
+      "force_staff*",
+      "dragon_lance"
+    ]
+  },
+  "recipe_dagon1lvl": {
+    "components": [
+      "point_booster",
+      "crown",
+      "wizard_hat"
+    ]
+  },
+  "recipe_dagon_2lvl": {
+    "components": [
+      "dagon1lvl"
+    ]
+  },
+  "recipe_dagon_3lvl": {
+    "components": [
+      "dagon_2lvl"
+    ]
+  },
+  "recipe_dagon_4lvl": {
+    "components": [
+      "dagon_3lvl"
+    ]
+  },
+  "recipe_dagon_5lvl": {
+    "components": [
+      "dagon_4lvl"
+    ]
+  },
+  "recipe_Aghanim's_Scepter": {
+    "components": [
+      "point_booster",
+      "staff_of_wizardry",
+      "ogre_axe",
+      "blade_of_alacrity"
+    ]
+  },
+  "recipe_Aghanim's Blessing Recipe": {
+    "components": [
+      "Aghanim's_Scepter"
+    ]
+  },
+  "recipe_refresher": {
+    "components": [
+      "ring_of_tarrasque",
+      "tiara_of_selemene"
+    ]
+  },
+  "recipe_Assault_Cuirass": {
+    "components": [
+      "buckler",
+      "hyperstone",
+      "platemail"
+    ]
+  },
+  "recipe_Heart_of_Tarrasque": {
+    "components": [
+      "reaver",
+      "ring_of_tarrasque"
+    ]
+  },
+  "recipe_black_king_bar": {
+    "components": [
+      "mithril_hammer",
+      "ogre_axe"
+    ]
+  },
+  "recipe_shivas_guard": {
+    "components": [
+      "platemail",
+      "splintmail",
+      "chasm_stone"
+    ]
+  },
+  "recipe_bloodstone": {
+    "components": [
+      "veil_of_discord",
+      "soul_booster"
+    ]
+  },
+  "recipe_Linken's_Sphere": {
+    "components": [
+      "persiveranse",
+      "ultimate_orb",
+      ""
+    ]
+  },
+  "recipe_lotus_orb": {
+    "components": [
+      "persiveranse",
+      "platemail",
+      "energy_booster"
+    ]
+  },
+  "recipe_meteor_hammer": {
+    "components": [
+      "kaya",
+      "crown"
+    ]
+  },
+  "recipe_starforge": {
+    "components": [
+      "meteor_hammer",
+      "ultimate_orb"
+    ]
+  },
+  "recipe_nullifier": {
+    "components": [
+      "sacred_relic",
+      "splintmail"
+    ]
+  },
+  "recipe_aeon_disk": {
+    "components": [
+      "vitality_booster",
+      "energy_booster"
+    ]
+  },
+  "recipe_kaya": {
+    "components": [
+      "staff_of_wizardry",
+      "robe_of_the_magi"
+    ]
+  },
+  "recipe_spirit_vessel": {
+    "components": [
+      "urn_of_shadows*",
+      "diadem"
+    ]
+  },
+  "recipe_essence_distiller": {
+    "components": [
+      "urn_of_shadows*",
+      "chainmail",
+      "wizard_hat"
+    ]
+  },
+  "recipe_vanguard": {
+    "components": [
+      "vitality_booster",
+      "ring_of_health"
+    ]
+  },
+  "recipe_crimson_guard": {
+    "components": [
+      "vanguard",
+      "buckler",
+      "helm_of_iron_will"
+    ]
+  },
+  "recipe_blade_mail": {
+    "components": [
+      "broadsword",
+      "splintmail"
+    ]
+  },
+  "recipe_soul_booster": {
+    "components": [
+      "point_booster",
+      "vitality_booster",
+      "energy_booster"
+    ]
+  },
+  "recipe_eternal_shroud": {
+    "components": [
+      "cloak",
+      "ogre_axe",
+      "vitality_booster"
+    ]
+  },
+  "recipe_consecrated_wraps": {
+    "components": [
+      "vitality_booster",
+      "shawl",
+      "crown"
+    ]
+  },
+  "recipe_crellas_crozier": {
+    "components": [
+      "ghost_scepter*",
+      "soul_booster"
+    ]
+  },
+  "recipe_rapier": {
+    "components": [
+      "sacred_relic",
+      "demon_edge"
+    ]
+  },
+  "recipe_monkey_king_bar": {
+    "components": [
+      "demon_edge",
+      "blitz_knuckles",
+      "quarterstaff"
+    ]
+  },
+  "recipe_radiance": {
+    "components": [
+      "sacred_relic",
+      "talisman_of_evasion"
+    ]
+  },
+  "recipe_butterfly": {
+    "components": [
+      "eaglesong",
+      "talisman_of_evasion",
+      "quarterstaff"
+    ]
+  },
+  "recipe_daedalus": {
+    "components": [
+      "crystalys",
+      "demon_edge"
+    ]
+  },
+  "recipe_skull_basher": {
+    "components": [
+      "mithril_hammer",
+      "belt_of_strength"
+    ]
+  },
+  "recipe_Battle_fury": {
+    "components": [
+      "persiveranse",
+      "broadsword",
+      "broadsword",
+      "quelling_blade"
+    ]
+  },
+  "recipe_manta_style": {
+    "components": [
+      "yasha",
+      "diadem"
+    ]
+  },
+  "recipe_crystalys": {
+    "components": [
+      "claymore",
+      "blades_of_attack"
+    ]
+  },
+  "recipe_dragon_lance": {
+    "components": [
+      "blade_of_alacrity",
+      "belt_of_strength"
+    ]
+  },
+  "recipe_Armlet_of_Mordiggian": {
+    "components": [
+      "helm_of_iron_will",
+      "gloves",
+      "blades_of_attack"
+    ]
+  },
+  "recipe_invis_sword": {
+    "components": [
+      "claymore",
+      "blitz_knuckles",
+      "shadow_amulet*"
+    ]
+  },
+  "recipe_silver_edge": {
+    "components": [
+      "shadow_blade*",
+      "demon_edge"
+    ]
+  },
+  "recipe_sange_and_yasha": {
+    "components": [
+      "sange",
+      "yasha"
+    ]
+  },
+  "recipe_kaya_and_sange": {
+    "components": [
+      "kaya",
+      "sange"
+    ]
+  },
+  "recipe_yasha_and_kaya": {
+    "components": [
+      "yasha",
+      "kaya"
+    ]
+  },
+  "recipe_satanic": {
+    "components": [
+      "reaver",
+      "claymore",
+      "morbid_mask"
+    ]
+  },
+  "recipe_mjollnir": {
+    "components": [
+      "maelstrom*",
+      "hyperstone"
+    ]
+  },
+  "recipe_Eye_of_Skadi": {
+    "components": [
+      "ultimate_orb",
+      "ultimate_orb",
+      "orb_of_frost"
+    ]
+  },
+  "recipe_sange": {
+    "components": [
+      "ogre_axe",
+      "belt_of_strength"
+    ]
+  },
+  "recipe_helm_of_the_dominator": {
+    "components": [
+      "helm_of_iron_will",
+      "crown"
+    ]
+  },
+  "recipe_maelstrom": {
+    "components": [
+      "mithril_hammer",
+      "gloves_of_haste*"
+    ]
+  },
+  "recipe_Gleipnir": {
+    "components": [
+      "rod_of_atos*",
+      "point_booster",
+      "chasm_stone"
+    ]
+  },
+  "recipe_desolator": {
+    "components": [
+      "mithril_hammer",
+      "mithril_hammer",
+      "blight_stone"
+    ]
+  },
+  "recipe_yasha": {
+    "components": [
+      "blade_of_alacrity",
+      "boots_of_elves"
+    ]
+  },
+  "recipe_mask_of_madness": {
+    "components": [
+      "morbid_mask",
+      "quarterstaff"
+    ]
+  },
+  "recipe_diffusal_blade": {
+    "components": [
+      "blade_of_alacrity",
+      "robe_of_the_magi"
+    ]
+  },
+  "recipe_disperser": {
+    "components": [
+      "diffusal_blade",
+      "eaglesong"
+    ]
+  },
+  "recipe_ethereal_blade": {
+    "components": [
+      "ultimate_orb",
+      "ghost_scepter*"
+    ]
+  },
+  "recipe_soul_ring": {
+    "components": [
+      "ring_of_protection",
+      "gauntlets",
+      "gauntlets"
+    ]
+  },
+  "recipe_arcane_boots": {
+    "components": [
+      "boots_of_speed*",
+      "ring_of_basilius",
+      "wizard_hat"
+    ]
+  },
+  "recipe_octarine_core": {
+    "components": [
+      "soul_booster",
+      "tiara_of_selemene"
+    ]
+  },
+  "recipe_orb_of_corrosion": {
+    "components": [
+      "orb_of_frost",
+      "blight_stone",
+      "slippers_of_agility",
+      "slippers_of_agility"
+    ]
+  },
+  "recipe_falcon_blade": {
+    "components": [
+      "blades_of_attack",
+      "fluffy_hat",
+      "sange_mask"
+    ]
+  },
+  "recipe_mage_slayer": {
+    "components": [
+      "persiveranse",
+      "cloak",
+      "blades_of_attack",
+      "orb_of_venom"
+    ]
+  },
+  "recipe_Drum_of_Endurance": {
+    "components": [
+      "headdress",
+      "belt_of_strength",
+      "wind_lace"
+    ]
+  },
+  "recipe_boots_of_bearing": {
+    "components": [
+      "tranquil_boots",
+      "Drum_of_Endurance",
+      "ring_of_tarrasque"
+    ]
+  },
+  "recipe_medallion_of_courage": {
+    "components": [
+      "chainmail",
+      "sange_mask",
+      "blight_stone"
+    ]
+  },
+  "recipe_solar_crest": {
+    "components": [
+      "pavise*",
+      "chainmail",
+      "wind_lace"
+    ]
+  },
+  "recipe_pavise": {
+    "components": [
+      "wizard_hat",
+      "fluffy_hat",
+      "ring_of_protection"
+    ]
+  },
+  "recipe_veil_of_discord": {
+    "components": [
+      "voodoo_mask",
+      "robe_of_the_magi",
+      "fluffy_hat"
+    ]
+  },
+  "recipe_Parasma": {
+    "components": [
+      "witch_blade",
+      "mystic_staff"
+    ]
+  },
+  "recipe_guardian_greaves": {
+    "components": [
+      "arcane_boots",
+      "mekansm"
+    ]
+  },
+  "recipe_rod_of_atos": {
+    "components": [
+      "staff_of_wizardry",
+      "vitality_booster"
+    ]
+  },
+  "recipe_abyssal_blade": {
+    "components": [
+      "skull_basher",
+      "dragon_lance"
+    ]
+  },
+  "recipe_heavens_halberd": {
+    "components": [
+      "ogre_axe",
+      "helm_of_iron_will"
+    ]
+  },
+  "recipe_skypiercer": {
+    "components": [
+      "heavens_halberd",
+      "sange",
+      "talisman_of_evasion"
+    ]
+  },
+  "recipe_tranquil_boots": {
+    "components": [
+      "boots_of_speed*",
+      "wind_lace",
+      "ring_of_regen"
+    ]
+  },
+  "recipe_glimmer_cape": {
+    "components": [
+      "shadow_amulet*",
+      "shawl"
+    ]
+  },
+  "recipe_harpoon": {
+    "components": [
+      "echo_sabre",
+      "dragon_lance"
+    ]
+  },
+  "recipe_specialists_array": {
+    "components": [
+      "blade_of_alacrity",
+      "broadsword"
+    ]
+  },
+  "recipe_hydras_breath": {
+    "components": [
+      "specialists_array",
+      "dragon_lance",
+      "orb_of_venom",
+      ""
+    ]
+  },
+  "recipe_berserkers_sabatons": {
+    "components": [
+      "phase_boots*",
+      "armlet"
+    ]
+  }
+}
